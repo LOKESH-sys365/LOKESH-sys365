@@ -3,6 +3,11 @@
 <p align="center">
   <em>Third-year B.Tech CSE student building full-stack and AI-native projects with Java, Spring Boot and React.</em>
 </p>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+ 
+<p align="center">
+  <img src="githubgif.gif" alt="My GIF" />
+</p>
  
 
  
